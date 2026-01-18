@@ -31,6 +31,23 @@ const Category = () => {
         </svg>
       ),
     },
+        {
+      name: "Job",
+      bgColor: "bg-[#DBEAFE]",
+      iconColor: "#2563EB",
+      icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <g clip-path="url(#clip0_26076_4585)">
+
+  </g>
+  <defs>
+    <clipPath id="clip0_26076_4585">
+      <rect width="24" height="24" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>
+      ),
+    },
     {
       name: "Real Estate",
       bgColor: "bg-[#DBEAFE]",
@@ -157,12 +174,12 @@ const Category = () => {
 
   return (
     <div className="flex items-center justify-center h-[60vh] py-12 px-4">
-      <div className="w-full max-w-6xl mx-auto">
+      <div className="w-full container mx-auto">
         <h2 className="text-center font-[Inter] text-[36px] not-italic font-bold leading-[normal] mb-8">
           Explore by Category
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 justify-center items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 justify-center items-center">
           {categories.map((category, index) => (
             <div
               key={index}
@@ -173,7 +190,7 @@ const Category = () => {
               >
                 {category.icon}
               </div>
-              <h1 className="text-[#374151] font-[Inter] text-[20px] not-italic font-medium leading-[24px]">
+              <h1 className="text-[#374151] text-center font-inter text-[20px] font-medium leading-[24px]">
                 {category.name}
               </h1>
             </div>
